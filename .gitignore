@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+env/
+
+# YOLO weights (download separately)
+models/*.pt
+models/*.onnx
+
+# Logs generated at runtime
+logs/*.csv
+
+# Screenshots
+screenshots/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Test videos (may be large)
+data/*.mp4
+data/*.avi
+data/*.mov
